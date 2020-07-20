@@ -21,10 +21,10 @@ services:
     environment:
       - SERVER_PORT=53000
       - SPRING_PROFILES_ACTIVE=dev
-      - SPRING__SHARDINGSPHERE_DATASOURCE_MASTER_URL=jdbc:mysql://tinyurl-master.mysql.com:3306/tiny_urldb?useUnicode=true&characterEncoding=utf8&characterSetResults=utf8
+      - SPRING_SHARDINGSPHERE_DATASOURCE_MASTER_URL=jdbc:mysql://tinyurl-master.mysql.com:3306/tiny_urldb?useUnicode=true&characterEncoding=utf8&characterSetResults=utf8
       - SPRING_SHARDINGSPHERE_DATASOURCE_MASTER_USERNAME=tiny_url_user
       - SPRING_SHARDINGSPHERE_DATASOURCE_MASTER_PASSWORD=Yy123456.
-      - SPRING__SHARDINGSPHERE_DATASOURCE_SLAVE0_URL=jdbc:mysql://tinyurl-slave0.mysql.com:3306/tiny_urldb?useUnicode=true&characterEncoding=utf8&characterSetResults=utf8
+      - SPRING_SHARDINGSPHERE_DATASOURCE_SLAVE0_URL=jdbc:mysql://tinyurl-slave0.mysql.com:3306/tiny_urldb?useUnicode=true&characterEncoding=utf8&characterSetResults=utf8
       - SPRING_SHARDINGSPHERE_DATASOURCE_SLAVE0_USERNAME=tiny_url_user
       - SPRING_SHARDINGSPHERE_DATASOURCE_SLAVE0_PASSWORD=Yy123456.
 `
